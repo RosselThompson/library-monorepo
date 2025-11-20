@@ -1,0 +1,22 @@
+{
+	"name": "library-api",
+	"version": "1.0.0",
+	"description": "",
+	"main": "dist/server.js",
+	"scripts": {
+		"dev": "nodemon --watch src --exec ts-node src/server.ts",
+		"db:migrate": "ts-node src/db/run-migration.ts",
+		"db:seed": "ts-node src/db/seed.ts"
+	},
+	"dependencies": {
+		"dotenv": "^16.6.1",
+		"sqlite": "^5.1.1",
+		"sqlite3": "^5.1.7"
+	},
+	"devDependencies": {
+		"@types/node": "^24.9.1",
+		"nodemon": "^3.1.10",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	}
+}

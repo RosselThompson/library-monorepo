@@ -1,0 +1,23 @@
+{
+  "name": "library-app",
+  "private": true,
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm-run-all --parallel api:dev web:dev",
+    "api:dev": "npm --workspace api run dev",
+    "web:dev": "npm --workspace web run dev",
+    "db:migrate": "npm --workspace api run db:migrate",
+    "db:seed": "npm --workspace api run db:seed"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "npm-run-all": "^4.1.5",
+    "typescript-eslint": "^8.46.2"
+  }
+}

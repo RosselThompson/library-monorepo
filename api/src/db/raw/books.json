@@ -1,0 +1,32 @@
+[
+  {
+    "id": "book1",
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "description": "A poetic story about childhood, friendship, and the search for meaning."
+  },
+  {
+    "id": "book2",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "A satire of social customs and prejudices in 19th-century England."
+  },
+  {
+    "id": "book3",
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "description": "A surreal journey of a girl who discovers a world of absurd logic and fantasy."
+  },
+  {
+    "id": "book4",
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "description": "The adventures of a knight who confuses reality with fantasy."
+  },
+  {
+    "id": "book5",
+    "title": "Frankenstein; or, The Modern Prometheus",
+    "author": "Mary Shelley",
+    "description": "The story of a scientist who defies the boundaries of life and death."
+  }
+]
